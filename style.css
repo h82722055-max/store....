@@ -1,0 +1,385 @@
+
+/* HEADER START*/
+nav ul li  {
+display: inline-block;
+padding: 50px 35px;
+
+ } 
+#navbar{
+    display:flex; width: 100px;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#navbar img{
+    width: 100px;
+    margin-left: 100px;
+    display: block;
+    height: auto;
+
+}
+#navbar ul{
+    display: flex;
+    margin: right 60px;
+   
+    
+
+}
+
+.navbar-img{
+    width: 100px;
+    margin-left: 100px;
+    display: block;
+    height: auto;
+}
+    
+
+.container{width: 100%; 
+     height: 85vh; 
+      background-image: url(https://img.pikbest.com/photo/20240813/stylish-mens-clothing-store-with-racks-of-luxury-shirts-on-display_10720819.jpg!f305cw);
+    background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+
+justify-content: center;
+
+    
+    background-color:black}
+    
+ nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    margin: auto;}
+
+ nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+ }
+    nav ul li a:hover{
+        color: rgb(129, 39, 87);
+        transition: 0.2s;
+    }
+    nav ul li a:hover{
+        color: rgb(141, 23, 23);
+        
+    }
+    .logo{
+        color: white;
+        font-size: 45px;
+        font-weight: bold;
+    }span{
+    color: rgb(182, 60, 11);
+    }
+    body {
+  margin: 0;
+}
+.containr {
+  padding: 0;
+  box-sizing: border-box;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #151f28;
+}
+
+.card-body {
+  width: 70%;
+  max-width: 800px;
+  height: 400px;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.25rem;
+  transition: all 400ms;
+}
+
+.card {
+  flex: 1;
+  height: 100%;
+  transition: all 400ms;
+  cursor: pointer;
+}
+.card > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card {
+  flex: 1;
+  height: 100%;
+  transition: all 400ms;
+  cursor: pointer;
+}
+.card:nth-child(odd) {
+  translate: 0 -20px;
+}
+.card:nth-child(even) {
+  translate: 0 20px;
+}
+.container:hover .card:not(:hover) {
+  filter: grayscale(100%);
+}
+.card:hover {
+  flex: 3;
+}
+.content{margin-bottom: 8%;
+margin-top: 12%;
+display: flex;
+justify-content: space-between;
+align-items: center;}
+.text-box{
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding: 60px;
+    
+    background-image: url(https://t4.ftcdn.net/jpg/06/49/61/31/360_F_649613142_QQi11MHdgRB7jW4mg8LPOZY4BoLWsfjf.jpg);
+
+    
+
+
+
+
+
+}
+.text-box h1 {
+
+    color:wheat
+    
+}
+.text-box p{
+    color: wheat;
+    margin: 20px 0 40px;
+    font-size: 20px;
+}
+span .lll{
+    color: yellow
+}
+.btn{text-decoration: none;color: white;font-weight: bold;background-color: slateblue;
+padding:35px 20px;;
+border-radius: 20px;
+box-shadow:0px 0px 5px black;
+    
+
+}
+.btn:hover{
+    
+
+    
+background-color: transparent
+;
+    text-decoration: none;
+    transition: 0.2s;
+    outline:none;
+
+
+    border: crimson 2px solid; }
+
+    section#About{
+        margin-top: 20px;
+        height: 100vh;
+        padding: 50px;
+        box-sizing: border-box;}
+        /* إعدادات الخط والألوان */
+body {
+    background-color: #f4f7f6;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    color: #333;
+    font-size: 2rem;
+    margin-bottom: 40px;
+}
+
+/* شبكة العرض المرنة */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* تصميم الكارت */
+.item-card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+    text-align: center;
+    transition: 0.4s;
+    border: 1px solid #eee;
+}
+
+.item-card:hover {
+    transform: translateY(-10px);
+}
+
+/* تنسيق الصورة */
+.img-box {
+    width: 100%;
+    height: 350px;
+}
+
+.img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* النصوص */
+.content {
+    padding: 20px;
+}
+
+.product-name {
+    font-size: 1.2rem;
+    color: #444;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 1.4rem;
+    color: #e67e22;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* زر الواتساب */
+.whatsapp-btn {
+    display: block;
+    background-color: #25d366; /* لون واتساب الرسمي */
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.whatsapp-btn:hover {
+    background-color: #128c7e;
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+}
+.wrapper {
+  display: inline-flex;
+  list-style: none;
+  height: 120px;
+  width: 100%;
+  padding-top: 40px;
+  font-family: "Poppins", sans-serif;
+  justify-content: center;
+}
+
+.wrapper .icon {
+  position: relative;
+  background: #fff;
+  border-radius: 50%;
+  margin: 10px;
+  width: 50px;
+  height: 50px;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: all 0.2s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  background: #fff;
+  color: #fff;
+  padding: 5px 8px;
+  border-radius: 5px;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .tooltip::before {
+  position: absolute;
+  content: "";
+  height: 8px;
+  width: 8px;
+  background: #fff;
+  bottom: -3px;
+  left: 50%;
+  transform: translate(-50%) rotate(45deg);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.wrapper .icon:hover .tooltip {
+  top: -45px;
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+.wrapper .icon:hover span,
+.wrapper .icon:hover .tooltip {
+  text-shadow: 0px -1px 0px rgba(0, 0, 0, 0.1);
+}
+
+.wrapper .facebook:hover,
+.wrapper .facebook:hover .tooltip,
+.wrapper .facebook:hover .tooltip::before {
+  background: #1877f2;
+  color: #fff;
+}
+
+.wrapper .twitter:hover,
+.wrapper .twitter:hover .tooltip,
+.wrapper .twitter:hover .tooltip::before {
+  background: #1da1f2;
+  color: #fff;
+}
+
+.wrapper .instagram:hover,
+.wrapper .instagram:hover .tooltip,
+.wrapper .instagram:hover .tooltip::before {
+  background: #e4405f;
+  color: #fff;
+}
+/* مثال */
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+}
+
+/* للشاشات الصغيرة (موبايل) */
+@media (max-width: 600px) {
+    .product {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
